@@ -72,12 +72,12 @@ Answering them meant building manual spreadsheet reports, and the definitions co
 
 ```mermaid
 flowchart LR
-  A[Ticketing tool export<br/>.xlsx / .csv] --> B[Import & validation<br/>column mapping, row checks,<br/>SHA-256 duplicate blocking]
-  B --> C[(PostgreSQL in the browser<br/>PGlite / WebAssembly)]
-  C --> D[SQL metrics layer<br/>working_seconds&#40;&#41;, breach,<br/>percentiles, period compare]
-  D --> E[React dashboard<br/>ECharts, drill-downs,<br/>“How?” panels]
-  F[Play Console<br/>review reports] --> B
-  C --> G[IndexedDB<br/>local persistence]
+  A["Ticketing tool export<br/>.xlsx / .csv"] --> B["Import & validation<br/>column mapping, row checks,<br/>SHA-256 duplicate blocking"]
+  B --> C[("PostgreSQL in the browser<br/>PGlite / WebAssembly")]
+  C --> D["SQL metrics layer<br/>working-hours function, breach,<br/>percentiles, period compare"]
+  D --> E["React dashboard<br/>ECharts, drill-downs,<br/>How? panels"]
+  F["Play Console<br/>review reports"] --> B
+  C --> G["IndexedDB<br/>local persistence"]
 ```
 
 - **Frontend:** React, Tailwind CSS (light and dark themes), Apache ECharts
